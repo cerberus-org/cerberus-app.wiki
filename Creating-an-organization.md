@@ -1,3 +1,3 @@
-[Create an organization](https://giphy.com/gifs/d7pzwOhDGp5RS4y0cW/html5)
+[Create an organization](https://gph.is/2LB6lBQ)
 
 
